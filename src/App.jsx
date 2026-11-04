@@ -1,10 +1,9 @@
-
+import Parent from './Parent'
 import './App.css'
-import InputSample from './InputSample'
 function App() {
   return (
     <div>
-      <InputSample/>
+      <Parent/>
     </div>
 
   )
